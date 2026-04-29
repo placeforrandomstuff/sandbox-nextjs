@@ -1,4 +1,5 @@
 import { logout } from "../actions/auth";
+import TaskTracker from "@/components/TaskTracker";
 
 export default function Dashboard() {
   return (
@@ -51,7 +52,7 @@ export default function Dashboard() {
           lineHeight: '1.5'
         }}>
           <p style={{ margin: '0 0 1rem 0' }}>WELCOME TO THE ZONE.</p>
-          <p style={{ margin: '0' }}>THIS IS A PLACEHOLDER FOR THE DASHBOARD. REPLACE THIS CONTENT WITH YOUR DATA.</p>
+          <TaskTracker />
         </div>
       </main>
     </div>
